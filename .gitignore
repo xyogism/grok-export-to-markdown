@@ -1,0 +1,8 @@
+# never commit real exports or converted output
+backend*.json
+backend*.json.gz
+grok-export*.json*
+grok-markdown/
+!tests/fixtures/backend.json
+!tests/fixtures/backend.json.gz
+__pycache__/

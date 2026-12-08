@@ -1,0 +1,45 @@
+{
+  "user": {"note": "synthetic top-level key, ignored"},
+  "conversations": [
+    {
+      "conversation": {
+        "id": "11111111-aaaa-bbbb-cccc-000000000001",
+        "create_time": "2026-01-05T15:00:00.000000Z",
+        "modify_time": "2026-01-05T15:05:00.000000Z",
+        "title": "How do I run my own Bitcoin node?",
+        "summary": "",
+        "starred": true,
+        "leaf_response_id": "r3"
+      },
+      "responses": [
+        {"response": {"_id": "r1", "sender": "human", "message": "How do I run my own Bitcoin node?", "create_time": "2026-01-05T15:00:10Z", "parent_response_id": null}},
+        {"response": {"_id": "r2", "sender": "assistant", "message": "Install Bitcoin Core and let it sync.", "model": "grok-test", "create_time": "2026-01-05T15:00:30Z", "parent_response_id": "r1"}},
+        {"response": {"_id": "r3", "sender": "human", "message": "Thanks! How much disk space?", "create_time": {"$date": {"$numberLong": "1767625500000"}}, "parent_response_id": "r2"}}
+      ]
+    },
+    {
+      "conversation": {
+        "id": "22222222-aaaa-bbbb-cccc-000000000002",
+        "create_time": 1765000000000,
+        "modify_time": 1765000100000,
+        "title": "Branched chat: regenerate",
+        "leaf_response_id": "b3"
+      },
+      "responses": [
+        {"response": {"_id": "b1", "sender": "human", "message": "Tell me a joke.", "create_time": "2025-12-06T05:00:00Z", "parent_response_id": null}},
+        {"response": {"_id": "b2", "sender": "assistant", "message": "OLD REGENERATED ANSWER", "create_time": "2025-12-06T05:00:05Z", "parent_response_id": "b1"}},
+        {"response": {"_id": "b3", "sender": "assistant", "message": "New answer on the kept branch.", "create_time": "2025-12-06T05:00:09Z", "parent_response_id": "b1"}}
+      ]
+    },
+    {
+      "conversation": {
+        "id": "33333333-aaaa-bbbb-cccc-000000000003",
+        "create_time": "2025-11-01T00:00:00Z",
+        "title": "",
+        "leaf_response_id": null
+      },
+      "responses": []
+    }
+  ],
+  "projects": []
+}
